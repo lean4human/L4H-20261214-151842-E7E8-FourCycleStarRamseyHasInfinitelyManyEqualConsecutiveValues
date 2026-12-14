@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-151842-E7E8-FourCycleStarRamseyHasInfinitelyManyEqualConsecutiveValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "930b72c7c2b0efa6555ae233df6cc967bd7d80c27766d4c080abfc7cba66ab16",
+      "source": {
+        "revision": "18af3db2afc7ff7769850e350ae0a8c1d357e6b3",
+        "path": "README.md",
+        "sha256": "326a5b35a4e485cbe2d96d61544dc0009a018005ee8fe200e0f5f4bb5d230353",
+        "authors": [
+          "S. A. Burr",
+          "Paul Erdős",
+          "R. J. Faudree",
+          "C. C. Rousseau",
+          "R. H. Schelp"
+        ],
+        "locator": "Section 4, p. 89, the question whether consecutive values agree infinitely often.\n第 4 节第 89 页，询问相邻值是否无穷多次相等。",
+        "prior_credit": "The five authors pose the question and list equal values at the first two positive indices. Boza’s 2026 revision records exact small values and discusses the range in which strict increase is known.\n\n五位作者提出此问，并在小值表中列出头两个正整数下标的取值相等。Boza 的 2026 年修订稿给出若干精确小值，并讨论已知严格递增的范围。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many positive integers $n$ such that $f(n+1)=f(n)$?",
+          "title": "Infinitely many equal consecutive four-cycle versus star Ramsey numbers",
+          "value": "The target asks whether adding a leaf leaves the Ramsey threshold unchanged at infinitely many sizes. Its negation says that equality ceases beyond some index."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个正整数 $n$，使得 $f(n+1)=f(n)$？",
+          "title": "四圈对星图的相邻 Ramsey 数是否无穷多次相等",
+          "value": "该目标询问增加一个叶子是否会在无穷多种星图大小上保持 Ramsey 阈值相等。否定命题表示相邻相等只出现有限次。"
+        }
+      }
+    }
+  }
 }
